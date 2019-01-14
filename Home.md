@@ -2,6 +2,7 @@
 
 ## Geocodage des données : 
 - https://adresse.data.gouv.fr/csv
+- http://www.convertcsv.com/geojson-to-csv.htm
 
 ## uMap
 
