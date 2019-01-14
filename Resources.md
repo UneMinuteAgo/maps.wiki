@@ -1,4 +1,4 @@
-## Geocodage : 
+## Geocodage des données : 
 - https://adresse.data.gouv.fr/csv
 
 ## uMap
